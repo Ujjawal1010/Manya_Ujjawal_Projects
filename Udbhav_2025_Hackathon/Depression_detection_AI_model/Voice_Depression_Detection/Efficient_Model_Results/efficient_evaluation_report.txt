@@ -1,0 +1,12 @@
+Test Evaluation Report
+======================
+Samples: 120
+Accuracy: 0.9250
+Precision: 0.9322
+Recall: 0.9167
+F1: 0.9244
+Threshold used: 0.5
+
+Confusion matrix:
+[[56  4]
+ [ 5 55]]

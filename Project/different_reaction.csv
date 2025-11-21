@@ -1,0 +1,57 @@
+Question Number,Question,Option 1,Option 2,Option 3,Option 4,Correct Option,Requirement,Valid Click,Option Selected,Button Clicked,Correct Response,Question Popup ISO,Question Popup Epoch,Question Popup HR,Option Selection ISO,Option Selection Epoch,Option Selection HR,Reaction Time in ms,Click X coords,Click Y Coords
+1,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Wrong option & Right click,True,Shortest Job First,Right,True,2025-11-06T17:19:38.467163+00:00,1762449578467,6576.528275,2025-11-06T17:19:43.339217+00:00,1762449583339,6581.400340,4872.000,835,426
+2,Which of these storages is closest to the CPU?,Cache Memory,Registers,RAM,SSD,Registers,Wrong option & Left click,True,RAM,Left,True,2025-11-06T17:19:44.355286+00:00,1762449584355,6582.416408,2025-11-06T17:19:48.303308+00:00,1762449588303,6586.364427,3948.000,694,498
+3,Which of these is an asymptotic notation?,Alpha,Beta,Gamma,Theta,Theta,Correct option & Right click,True,Theta,Left,False,2025-11-06T17:19:48.915079+00:00,1762449588915,6586.976201,2025-11-06T17:19:53.019147+00:00,1762449593019,6591.080265,4104.000,821,512
+3,Which of these is an asymptotic notation?,Alpha,Beta,Gamma,Theta,Theta,Correct option & Right click,True,Theta,Right,True,2025-11-06T17:19:48.915079+00:00,1762449588915,6586.976201,2025-11-06T17:19:54.899268+00:00,1762449594899,6592.960388,5984.000,821,506
+4,What is the time complexity of Merge Sort?,n,n^2,nlogn,Constant,nlogn,Correct option & Left click,True,nlogn,Right,False,2025-11-06T17:19:55.514445+00:00,1762449595514,6593.575566,2025-11-06T17:19:56.423074+00:00,1762449596423,6594.484196,909.000,715,506
+4,What is the time complexity of Merge Sort?,n,n^2,nlogn,Constant,nlogn,Correct option & Left click,True,nlogn,Left,True,2025-11-06T17:19:55.514445+00:00,1762449595514,6593.575566,2025-11-06T17:19:56.775084+00:00,1762449596775,6594.836203,1261.000,713,507
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1,Which of these storages is closest to the CPU?,Cache Memory,Registers,RAM,SSD,Registers,Correct option & Right click,True,Cache Memory,Right,False,2025-11-06T17:35:26.175458+00:00,1762450526175,7524.236570,2025-11-06T17:35:31.475618+00:00,1762450531475,7529.536742,5300.000,680,246
+1,Which of these storages is closest to the CPU?,Cache Memory,Registers,RAM,SSD,Registers,Correct option & Right click,True,Registers,Right,True,2025-11-06T17:35:26.175458+00:00,1762450526175,7524.236570,2025-11-06T17:35:33.899444+00:00,1762450533899,7531.960565,7724.000,833,266
+2,What is the time complexity of Merge Sort?,n,n^2,nlogn,Constant,nlogn,Wrong option & Left click,True,Constant,Left,True,2025-11-06T17:35:34.508373+00:00,1762450534508,7532.569479,2025-11-06T17:35:37.543594+00:00,1762450537543,7535.604740,3035.000,859,322
+3,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Wrong option & Right click,True,First Come First Serve,Right,True,2025-11-06T17:35:38.157187+00:00,1762450538157,7536.218297,2025-11-06T17:35:40.227405+00:00,1762450540227,7538.288513,2070.000,763,259
+4,Which of these is an asymptotic notation?,Alpha,Beta,Gamma,Theta,Theta,Correct option & Left click,True,Theta,Left,True,2025-11-06T17:35:40.831691+00:00,1762450540831,7538.892812,2025-11-06T17:35:43.339035+00:00,1762450543339,7541.400143,2508.000,892,346
+
+
+1,Which of these is an asymptotic notation?,Alpha,Beta,Gamma,Theta,Theta,Correct option & Right click,True,Gamma,Left,False,2025-11-06T17:36:38.156485+00:00,1762450598156,7596.217598,2025-11-06T17:36:40.592054+00:00,1762450600592,7598.653175,2436.000,702,374
+
+
+
+
+
+1,Which of these storages is closest to the CPU?,Cache Memory,Registers,RAM,SSD,Registers,Wrong option & Left click,True,RAM,Left,True,2025-11-06T17:41:23.668967+00:00,1762450883668,7881.730087,2025-11-06T17:41:29.552368+00:00,1762450889552,7887.613490,5884.000,669,493
+
+1,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Wrong option & Left click,True,Longest Job First,Right,False,2025-11-06T17:41:52.164926+00:00,1762450912164,7910.226043,2025-11-06T17:41:53.567862+00:00,1762450913567,7911.628984,1403.000,880,480
+
+1,Which of these is an asymptotic notation?,Alpha,Beta,Gamma,Theta,Theta,Wrong option & Left click,True,Beta,Left,True,2025-11-07T03:41:15.414310+00:00,1762486875414,446.475825,2025-11-07T03:41:52.718196+00:00,1762486912718,483.779718,37304.000,893,329
+2,Which of these storages is closest to the CPU?,Cache Memory,Registers,RAM,SSD,Registers,Wrong option & Right click,True,SSD,Right,True,2025-11-07T03:41:53.534160+00:00,1762486913534,484.595677,2025-11-07T03:42:08.848053+00:00,1762486928848,499.909578,15314.000,942,493
+3,What is the time complexity of Merge Sort?,n,n^2,nlogn,Constant,nlogn,Correct option & Right click,True,nlogn,Right,True,2025-11-07T03:42:09.453925+00:00,1762486929453,500.515454,2025-11-07T03:42:23.431043+00:00,1762486943431,514.492597,13978.000,642,470
+4,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Correct option & Left click,True,First Come First Serve,Left,False,2025-11-07T03:42:24.041750+00:00,1762486944041,515.103278,2025-11-07T03:42:38.708432+00:00,1762486958708,529.769957,14667.000,557,339
+4,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Correct option & Left click,True,Round Robin,Left,True,2025-11-07T03:42:24.041750+00:00,1762486944041,515.103278,2025-11-07T03:42:41.105493+00:00,1762486961105,532.167022,17064.000,581,461
+
+
+1,What is the time complexity of Merge Sort?,n,n^2,nlogn,Constant,nlogn,Correct option & Left click,True,nlogn,Left,True,2025-11-07T07:06:11.684344+00:00,1762499171684,4099.081414,2025-11-07T07:06:17.901682+00:00,1762499177901,4105.298769,6217.000,681,469
+2,Which of these is an asymptotic notation?,Alpha,Beta,Gamma,Theta,Theta,Correct option & Right click,True,Theta,Right,True,2025-11-07T07:06:18.691243+00:00,1762499178691,4106.088322,2025-11-07T07:06:25.939788+00:00,1762499185939,4113.336869,7248.000,875,444
+3,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Wrong option & Right click,True,First Come First Serve,Right,True,2025-11-07T07:06:26.552986+00:00,1762499186553,4113.950061,2025-11-07T07:06:29.586856+00:00,1762499189586,4116.983942,3033.000,618,337
+4,Which of these storages is closest to the CPU?,Cache Memory,Registers,RAM,SSD,Registers,Wrong option & Left click,True,Cache Memory,Left,True,2025-11-07T07:06:30.199860+00:00,1762499190199,4117.596951,2025-11-07T07:06:32.435067+00:00,1762499192435,4119.832152,2236.000,661,348
+1,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Wrong option & Left click,True,First Come First Serve,Right,False,2025-11-07T07:24:24.310165+00:00,1762500264310,5191.707236,2025-11-07T07:24:31.806415+00:00,1762500271806,5199.203500,7496.000,611,330,N0001,C:\Users\Ujjawal Bansal\OneDrive\Desktop\College\Personal Coding\Python\Project\audio\session_001.wav
+1,Which of these is a Preemptive CPU Scheduling Algorithm?,First Come First Serve,Shortest Job First,Round Robin,Longest Job First,Round Robin,Wrong option & Left click,True,First Come First Serve,Left,True,2025-11-07T07:24:24.310165+00:00,1762500264310,5191.707236,2025-11-07T07:24:32.774197+00:00,1762500272774,5200.171275,8464.000,611,330,N0001,C:\Users\Ujjawal Bansal\OneDrive\Desktop\College\Personal Coding\Python\Project\audio\session_001.wav
+2,Which of these storages is closest to the CPU?,Cache Memory,Registers,RAM,SSD,Registers,Correct option & Right click,True,Registers,Right,True,2025-11-07T07:24:33.375901+00:00,1762500273375,5200.772990,2025-11-07T07:24:36.294004+00:00,1762500276294,5203.691081,2919.000,832,333,N0001,C:\Users\Ujjawal Bansal\OneDrive\Desktop\College\Personal Coding\Python\Project\audio\session_001.wav
+3,Which of these is an asymptotic notation?,Alpha,Beta,Gamma,Theta,Theta,Wrong option & Right click,True,Gamma,Right,True,2025-11-07T07:24:36.910724+00:00,1762500276910,5204.307811,2025-11-07T07:24:39.861074+00:00,1762500279861,5207.258153,2951.000,628,464,N0001,C:\Users\Ujjawal Bansal\OneDrive\Desktop\College\Personal Coding\Python\Project\audio\session_001.wav
+4,What is the time complexity of Merge Sort?,n,n^2,nlogn,Constant,nlogn,Correct option & Left click,True,nlogn,Left,True,2025-11-07T07:24:40.462671+00:00,1762500280462,5207.859747,2025-11-07T07:24:42.358105+00:00,1762500282358,5209.755186,1896.000,703,446,N0001,C:\Users\Ujjawal Bansal\OneDrive\Desktop\College\Personal Coding\Python\Project\audio\session_001.wav
