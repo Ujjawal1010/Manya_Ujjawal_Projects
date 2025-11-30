@@ -1,6 +1,6 @@
 from typing import List
 from pydantic import BaseModel, Field
-from beanie import Document
+from beanie import Document, PydanticObjectId
 from datetime import datetime
 from bson import ObjectId
 
@@ -15,7 +15,7 @@ class OrderItem(BaseModel):
 class Order(Document):
     user_name: str
     phone: str
-    restaurant_id: ObjectId
+    restaurant_id: PydanticObjectId
 
     items: List[OrderItem] = []
     total_price: float
