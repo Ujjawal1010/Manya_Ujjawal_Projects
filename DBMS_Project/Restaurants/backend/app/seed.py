@@ -40,28 +40,29 @@ SAMPLE_RESTAURANTS = [
 
 
 async def run_seed():
-    # Connect motor client using settings
+    # 1) Create motor client and select database
     client = AsyncIOMotorClient(settings.MONGODB_URI)
     db = client[settings.DB_NAME]
 
-    # Initialize Beanie with models so we can use Document helpers
+    # 2) Initialize Beanie with your models (so app works later)
     await init_beanie(database=db, document_models=[Restaurant])
-
     print("Connected to DB — seeding restaurants...")
 
-    # Clear existing sample restaurants 
-    await Restaurant.get_motor_collection().delete_many({})
+    # 3) Use Motor collection operations directly (works with any Beanie version)
+    coll = db.get_collection("restaurants")
 
-    # 4) Insert sample restaurants
-    # Use the underlying motor collection to insert the dicts directly
-    result = await Restaurant.get_motor_collection().insert_many(SAMPLE_RESTAURANTS)
+    # 4) Clear existing sample restaurants (useful in dev)
+    await coll.delete_many({})
+
+    # 5) Insert sample restaurants (insert_many returns InsertManyResult)
+    result = await coll.insert_many(SAMPLE_RESTAURANTS)
     print(f"Inserted restaurant ids: {result.inserted_ids}")
 
-    # 5) Ensure 2dsphere index on location for geo queries
-    await Restaurant.get_motor_collection().create_index([("location", "2dsphere")])
+    # 6) Ensure 2dsphere index on location for geo queries
+    await coll.create_index([("location", "2dsphere")])
     print("Created 2dsphere index on 'location' field")
 
-    # 6) Close client
+    # 7) Close client
     client.close()
     print("Seeding complete.")
 

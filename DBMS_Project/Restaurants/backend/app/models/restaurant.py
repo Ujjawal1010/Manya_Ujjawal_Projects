@@ -9,12 +9,6 @@ class MenuItem(BaseModel):
     desc: str = ""
 
 class Restaurant(Document):
-    """
-    Restaurant document stored in the `restaurants` collection.
-
-    location must be a GeoJSON Point: {"type": "Point", "coordinates": [lng, lat]}
-    (NOTE: order is longitude, latitude)
-    """
     name: str
     cuisine: List[str] = []
     rating: float = 0.0
@@ -26,5 +20,5 @@ class Restaurant(Document):
     address: str = ""
     menu: List[MenuItem] = []
 
-    class Collection:
+    class Settings:
         name = "restaurants"

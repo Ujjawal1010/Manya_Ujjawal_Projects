@@ -6,9 +6,6 @@ from bson import ObjectId
 
 
 class OrderItem(BaseModel):
-    """
-    Each item in the order (snapshot from restaurant's menu)
-    """
     itemId: str
     name: str
     price: float
@@ -16,9 +13,6 @@ class OrderItem(BaseModel):
 
 
 class Order(Document):
-    """
-    Order document stored in the `orders` collection.
-    """
     user_name: str
     phone: str
     restaurant_id: ObjectId
@@ -28,8 +22,8 @@ class Order(Document):
 
     delivery_address: str
 
-    status: str = "pending"  # pending / accepted / delivered
+    status: str = "pending"
     created_at: datetime = Field(default_factory=datetime.utcnow)
 
-    class Collection:
+    class Settings:
         name = "orders"
