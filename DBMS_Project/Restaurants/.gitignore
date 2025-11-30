@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# ---- Environment Variables ----
+.env
+backend/.env
+frontend/.env
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.swp
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Streamlit cache ----
+.streamlit/
+frontend/.streamlit/
+
+# ---- FastAPI / Uvicorn ----
+*.log
+
+# ---- Node.js (if any later) ----
+node_modules/
+
+# ---- Build artifacts ----
+build/
+dist/
