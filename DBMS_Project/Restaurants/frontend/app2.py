@@ -72,12 +72,13 @@ def show_home():
     with col1:
         st.subheader("Search Settings")
         # Default coordinates set to New Delhi (based on your seed.py)
-        lat = st.number_input("Latitude", value=28.6139, format="%.4f")
-        lng = st.number_input("Longitude", value=77.2090, format="%.4f")
+        lat = st.number_input("Latitude", value=30.4146, format="%.4f")
+        lng = st.number_input("Longitude", value=77.9678, format="%.4f")
         radius = st.slider("Radius (meters)", 500, 10000, 5000)
         
         # Cuisine filter
-        cuisine_opt = st.selectbox("Cuisine (Optional)", ["All", "Indian", "Chinese", "Italian"])
+        cuisine_opt = st.selectbox("Cuisine (Optional)", ["All", "Indian", "North Indian", "Punjabi", "Fast Food", "Chinese",
+                                                           "Cafe", "Bakery", "Continental", "Pan-Asian", "Italian", "Mexican", "American"])
         cuisine_val = None if cuisine_opt == "All" else cuisine_opt
         
         if st.button("Find Restaurants", use_container_width=True):
